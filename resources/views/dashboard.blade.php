@@ -24,7 +24,7 @@ coupon codes, discount codes, promo codes, deals, shopping guides, savings tips,
 
         <div class="dropdown">
             <button class="btn btn-outline-primary dropdown-toggle d-flex align-items-center" type="button" id="profileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-                <img src="{{asset('images/profile.png')}}" alt="Profile Picture" class="rounded-circle me-2"  style="width: 40px; height: 40px;">
+                <img src="{{asset('front/assets/img/profile.png')}}" alt="Profile Picture" class="rounded-circle me-2"  style="width: 40px; height: 40px;">
                 {{ Auth::user()->name }}
             </button>
             <ul class="dropdown-menu dropdown-menu-end shadow-lg" aria-labelledby="profileDropdown">
