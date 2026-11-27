@@ -1,0 +1,51 @@
+:root {
+    /* =========================================
+       1. BRAND COLORS (Purples & Magentas)
+       ========================================= */
+    --brand-primary: #7e22ce;       /* Main vibrant purple (buttons, links) */
+    --brand-primary-dark: #4c1d95;  /* Darker purple for hovers */
+    --brand-primary-light: #a855f7; /* Lighter purple for badges, highlights */
+    
+    --brand-accent: #ec4899;        /* Magenta/Pink accent (used in gradients) */
+    
+    /* The deep purple used in your hero section background */
+    --brand-deep-purple: #3b0764;   
+    
+    /* =========================================
+       2. BACKGROUND COLORS
+       ========================================= */
+    --bg-body: #f9fafb;             /* Slightly off-white for the main page background */
+    --bg-surface: #ffffff;          /* Pure white for cards, sidebars, and articles */
+    --bg-dark: #0a0a0a;             /* Very dark background for Navbar & Footer */
+    --bg-dark-accent: #1a0b2e;      /* Dark purple tint for dark cards/blocks */
+
+    /* =========================================
+       3. TEXT COLORS
+       ========================================= */
+    --text-main: #111827;           /* Darkest gray for main headings ("Featured Articles") */
+    --text-body: #4b5563;           /* Medium gray for paragraphs and descriptions */
+    --text-muted: #9ca3af;          /* Light gray for dates, read times, placeholder text */
+    --text-light: #ffffff;          /* Pure white for text on dark backgrounds */
+    --text-light-muted: #d1d5db;    /* Dimmed white for text on dark backgrounds */
+
+    /* =========================================
+       4. BORDERS & DIVIDERS
+       ========================================= */
+    --border-light: #e5e7eb;        /* Borders for white cards */
+    --border-dark: #2d2d2d;         /* Borders on dark sections */
+    
+    /* =========================================
+       5. GRADIENTS
+       ========================================= */
+    /* The beautiful gradient seen in your footer/subscribe button */
+    --gradient-brand: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+    --gradient-dark-bg: linear-gradient(180deg, #0a0a0a 0%, #3b0764 100%);
+    
+    /* =========================================
+       6. BOX SHADOWS
+       ========================================= */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-brand: 0 4px 14px 0 rgba(126, 34, 206, 0.3);
+}

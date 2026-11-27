@@ -1,0 +1,1 @@
+<img src="{{ asset('front/assets/img/logo.png') }}" {{ $attributes }}>
